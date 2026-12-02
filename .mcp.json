@@ -1,0 +1,23 @@
+{
+  "mcpServers": {
+    "atlassian": {
+      "type": "http",
+      "url": "https://mcp.atlassian.com/v2/mcp"
+    },
+    "playwright": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "@playwright/mcp@0.0.86",
+        "--browser",
+        "chromium",
+        "--isolated",
+        "--viewport-size",
+        "1440x900",
+        "--output-dir",
+        ".playwright-mcp"
+      ],
+      "env": {}
+    }
+  }
+}
