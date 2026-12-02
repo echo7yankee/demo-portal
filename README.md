@@ -37,3 +37,7 @@ docs/plans/     plans written at the start of each ticket
 .claude/        team rules for the AI assistant
 .github/        CI and the pull request template
 ```
+
+## Licence
+
+MIT, see `LICENSE`.
