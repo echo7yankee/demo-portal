@@ -1,0 +1,26 @@
+/* Design tokens for DEMO-13, from the design (artboards 01, 02, 03). */
+:root {
+  --font-family: Inter, system-ui, sans-serif;
+
+  --color-page: #f4f5f7;
+  --color-surface: #ffffff;
+  --color-text: #172b4d;
+  --color-text-muted: #5e6c84;
+  --color-border: #dfe1e6;
+  --color-primary: #0e7c66;
+  --color-on-primary: #ffffff;
+  --color-error: #c9372c;
+  --color-error-surface: #fbebea;
+
+  --font-size-xs: 12px;
+  --line-height-xs: 16px;
+  --font-size-sm: 14px;
+  --line-height-sm: 20px;
+  --font-size-lg: 24px;
+  --line-height-lg: 32px;
+
+  --radius: 8px;
+  --control-height: 44px;
+  --top-bar-height: 64px;
+  --card-width: 400px;
+}
