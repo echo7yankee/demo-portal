@@ -19,7 +19,8 @@ Read-only: report, never fix. Fixes go through the developer.
 
 ## Reading the design
 
-- Open the design link from the ticket in the Playwright browser. Each artboard has a deep link: the design link followed by `#artboard-<Name>`.
-- Read text from the page snapshot. Read exact colours and sizes from the artboard's own elements with the browser tools; the artboards are rendered in frames inside the page.
+- Open the design link from the ticket in the Playwright browser. Each artboard has a deep link: the design link followed by `#artboard-<Name>`. No sign-in is needed.
+- Read text, headings, labels, placeholders and order from the page snapshot (`browser_snapshot`); it includes the artboards' content.
+- Read exact colours, font sizes, weights, sizes and radius with `browser_evaluate` on the element's snapshot `ref`, using `getComputedStyle(element)`. Script on the top page cannot see inside the artboards.
 - The colour around the artboards belongs to the viewer, not to the design: use the artboard's outermost element for the page background.
-- Never guess a value from a screenshot when it can be read exactly.
+- Do not use screenshots of the design for values; they can render partly. Never guess a value that can be read exactly.
