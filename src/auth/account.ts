@@ -7,8 +7,7 @@ import {
   type StoredUser,
 } from './storage';
 import type { SignUpInput } from './validation';
-
-export const DUPLICATE_EMAIL_MESSAGE = 'An account with this email already exists.';
+import { messages } from '../messages';
 
 export type SignUpResult = { ok: true } | { ok: false; error: string };
 
@@ -30,7 +29,7 @@ async function hashPassword(password: string): Promise<string> {
 /** Registers the account and signs the user in. Expects input that passed validation. */
 export async function signUp(input: SignUpInput): Promise<SignUpResult> {
   if (findUser(input.email)) {
-    return { ok: false, error: DUPLICATE_EMAIL_MESSAGE };
+    return { ok: false, error: messages.signUp.emailAlreadyRegistered };
   }
 
   const email = input.email.trim();

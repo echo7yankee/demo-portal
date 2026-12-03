@@ -1,3 +1,5 @@
+import { messages } from '../messages';
+
 export interface SignUpInput {
   firstName: string;
   email: string;
@@ -20,17 +22,17 @@ export function validateSignUp(input: SignUpInput): SignUpErrors {
   const email = input.email.trim();
 
   if (firstName === '') {
-    errors.firstName = 'Enter your first name';
+    errors.firstName = messages.signUp.firstNameRequired;
   }
 
   if (email === '') {
-    errors.email = 'Enter your email address';
+    errors.email = messages.signUp.emailRequired;
   } else if (!EMAIL_PATTERN.test(email)) {
-    errors.email = 'Enter a valid email address';
+    errors.email = messages.signUp.emailInvalid;
   }
 
   if (input.password.length < MIN_PASSWORD_LENGTH) {
-    errors.password = 'Use at least 8 characters';
+    errors.password = messages.signUp.passwordTooShort;
   }
 
   return errors;
