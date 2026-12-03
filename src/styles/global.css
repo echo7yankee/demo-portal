@@ -1,4 +1,6 @@
 /* Base styles only. Design tokens come from the design, per ticket. */
+@import './tokens.css';
+
 *,
 *::before,
 *::after {
@@ -7,8 +9,17 @@
 
 body {
   margin: 0;
-  font-family: system-ui, sans-serif;
+  font-family: var(--font-family);
   line-height: 1.5;
+  color: var(--color-text);
+  background-color: var(--color-page);
+}
+
+/* Focus style: not in the design (DEMO-13 plan, assumption 9). */
+input:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
 }
 
 .placeholder {
